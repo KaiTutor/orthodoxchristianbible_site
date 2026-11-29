@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "fetched_at": "2026-07-13T23:48:48.326Z",
+  "fetched_at": "2026-11-29T16:53:29.086Z",
   "data": {
     "pascha_distance": 232,
     "julian_day_number": 2461375,
@@ -22,13 +22,18 @@
     "fast_level_desc": "Nativity Fast",
     "fast_exception": 2,
     "fast_exception_desc": "Fish, Wine and Oil are Allowed",
+    "fast_abstentions": [
+      "meat",
+      "dairy",
+      "eggs"
+    ],
     "saints": [
       "Our Venerable Father Frumentius, first Bishop of Ethiopia (4th c.)"
     ],
     "service_notes": null,
     "abbreviated_reading_indices": [
-      4,
-      6
+      5,
+      7
     ],
     "readings": [
       {
