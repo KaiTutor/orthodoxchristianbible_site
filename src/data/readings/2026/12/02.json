@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "fetched_at": "2026-07-13T23:48:49.023Z",
+  "fetched_at": "2026-12-02T05:40:42.288Z",
   "data": {
     "pascha_distance": 234,
     "julian_day_number": 2461377,
@@ -12,7 +12,7 @@
     "titles": [
       "Wednesday of the 27th week after Pentecost"
     ],
-    "summary_title": "Prophet Habbakuk",
+    "summary_title": "Holy Prophet Habbakuk (Abbacum) (7th c. BC).; Holy Martyr Myrope (Myropea) of Chios (251); Our Holy Father Athanasius \"the Resurrected,\" Recluse of the Kiev Caves (1176)",
     "feast_level": 0,
     "feast_level_description": "Liturgy",
     "feasts": null,
@@ -20,8 +20,17 @@
     "fast_level_desc": "Nativity Fast",
     "fast_exception": 0,
     "fast_exception_desc": "",
+    "fast_abstentions": [
+      "meat",
+      "fish",
+      "dairy",
+      "eggs",
+      "wine",
+      "oil"
+    ],
     "saints": [
-      "Prophet Habbakuk",
+      "Holy Prophet Habbakuk (Abbacum) (7th c. BC).",
+      "Joannicos the Monk of Devich",
       "Holy Martyr Myrope (Myropea) of Chios (251)",
       "Our Holy Father Athanasius \"the Resurrected,\" Recluse of the Kiev Caves (1176)",
       "Saint (Stephen) Uroš, King of Serbia (1367)",

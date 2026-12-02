@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "fetched_at": "2026-07-13T23:48:49.368Z",
+  "fetched_at": "2026-12-02T05:40:42.634Z",
   "data": {
     "pascha_distance": 235,
     "julian_day_number": 2461378,
@@ -12,7 +12,7 @@
     "titles": [
       "Thursday of the 27th week after Pentecost"
     ],
-    "summary_title": "Prophet Zephaniah; Ven. Savva of Zvenigorod",
+    "summary_title": "Prophet Zephaniah; Ven. Savva of Zvenigorod; Our Venerable Father John the Silent, Bishop of Colonia (558)",
     "feast_level": 3,
     "feast_level_description": "Red squigg (doxology typikon symbol)",
     "feasts": null,
@@ -20,9 +20,17 @@
     "fast_level_desc": "Nativity Fast",
     "fast_exception": 1,
     "fast_exception_desc": "Wine and Oil are Allowed",
+    "fast_abstentions": [
+      "meat",
+      "fish",
+      "dairy",
+      "eggs"
+    ],
     "saints": [
       "Prophet Zephaniah",
       "Ven. Savva of Zvenigorod",
+      "Theodore, Archbishop of Alexandria",
+      "Angelis the New Martyr",
       "Our Venerable Father John the Silent, Bishop of Colonia (558)"
     ],
     "service_notes": null,
@@ -157,7 +165,7 @@
     ],
     "stories": [
       {
-        "title": "Holy Prophet Zephaniah (Sophonias) (7th c. BC)",
+        "title": "Prophet Zephaniah",
         "story": "<p>He is ranked ninth among the Minor Prophets. He lived in Jerusalem in the reign of King Josiah (640-609), and according to some was the great-grandson of King Hezekiah. His name means “The Lord Protects” or “The Lord’s watch-post.”</p>"
       },
       {
