@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "fetched_at": "2026-07-13T23:48:49.719Z",
+  "fetched_at": "2026-12-03T10:07:09.726Z",
   "data": {
     "pascha_distance": 236,
     "julian_day_number": 2461379,
@@ -12,18 +12,26 @@
     "titles": [
       "Friday of the 27th week after Pentecost"
     ],
-    "summary_title": "Hieromartyr Alexander Hotovitzky",
+    "summary_title": "Holy Great Martyr Barbara (290); Our Righteous Father John of Damascus (760); Saint Gennadius, Archbishop of Novgorod (1505)",
     "feast_level": 0,
     "feast_level_description": "Liturgy",
-    "feasts": [
-      "Hieromartyr Alexander Hotovitzky"
-    ],
+    "feasts": null,
     "fast_level": 5,
     "fast_level_desc": "Nativity Fast",
     "fast_exception": 0,
     "fast_exception_desc": "",
+    "fast_abstentions": [
+      "meat",
+      "fish",
+      "dairy",
+      "eggs",
+      "wine",
+      "oil"
+    ],
     "saints": [
+      "Juliana the Martyr of Heliopolis",
       "Holy Great Martyr Barbara (290)",
+      "Hieromartyr Alexander Hotovitzky, Missionary to America (1937)",
       "Our Righteous Father John of Damascus (760)",
       "Saint Gennadius, Archbishop of Novgorod (1505)"
     ],
