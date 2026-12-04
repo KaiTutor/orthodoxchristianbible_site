@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "fetched_at": "2026-07-13T23:48:50.091Z",
+  "fetched_at": "2026-12-04T16:54:05.045Z",
   "data": {
     "pascha_distance": 237,
     "julian_day_number": 2461380,
@@ -22,13 +22,18 @@
     "fast_level_desc": "Nativity Fast",
     "fast_exception": 2,
     "fast_exception_desc": "Fish, Wine and Oil are Allowed",
+    "fast_abstentions": [
+      "meat",
+      "dairy",
+      "eggs"
+    ],
     "saints": [
       "St Cosmas the Protos of Mount Athos and his companions (ca. 1274)"
     ],
     "service_notes": null,
     "abbreviated_reading_indices": [
       4,
-      6
+      7
     ],
     "readings": [
       {
