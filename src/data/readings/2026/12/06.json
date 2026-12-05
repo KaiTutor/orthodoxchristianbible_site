@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "fetched_at": "2026-07-13T23:48:50.454Z",
+  "fetched_at": "2026-12-05T17:04:54.882Z",
   "data": {
     "pascha_distance": 238,
     "julian_day_number": 2461381,
@@ -22,6 +22,11 @@
     "fast_level_desc": "Nativity Fast",
     "fast_exception": 2,
     "fast_exception_desc": "Fish, Wine and Oil are Allowed",
+    "fast_abstentions": [
+      "meat",
+      "dairy",
+      "eggs"
+    ],
     "saints": [
       "New Martyr Nicolas Karamos of Smyrna (1657)",
       "St Maximus, Metropolitan of Kiev & Vladimir (1305)"
