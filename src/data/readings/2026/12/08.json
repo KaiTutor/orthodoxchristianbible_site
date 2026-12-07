@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "fetched_at": "2026-07-13T23:48:51.174Z",
+  "fetched_at": "2026-12-07T21:45:17.592Z",
   "data": {
     "pascha_distance": 240,
     "julian_day_number": 2461383,
@@ -12,7 +12,7 @@
     "titles": [
       "Tuesday of the 28th week after Pentecost"
     ],
-    "summary_title": "Ven. Patapius of Thebes",
+    "summary_title": "Ven. Patapius of Thebes; Holy Apostles Sosthenes, Apollos, Tychicus and Epaphroditus, Cephas and Caesar",
     "feast_level": 0,
     "feast_level_description": "Liturgy",
     "feasts": null,
@@ -20,6 +20,12 @@
     "fast_level_desc": "Nativity Fast",
     "fast_exception": 1,
     "fast_exception_desc": "Wine and Oil are Allowed",
+    "fast_abstentions": [
+      "meat",
+      "fish",
+      "dairy",
+      "eggs"
+    ],
     "saints": [
       "Ven. Patapius of Thebes",
       "Holy Apostles Sosthenes, Apollos, Tychicus and Epaphroditus, Cephas and Caesar"
@@ -149,7 +155,7 @@
     ],
     "stories": [
       {
-        "title": "Our Venerable Father Patapius (6th or 7th c.)",
+        "title": "Ven. Patapius of Thebes",
         "story": "<p>He was born at Thebes in Egypt, and at a young age left his pious parents, his inheritance and his acquaintances to dwell in the Egyptian desert, devoting himself to ceaseless prayer. After many years, he reputation spread and, despite his desire for solitude, throngs of pilgrims would seek him out for his prayers and counsel. To escape the attentions of men, he did a surprising thing: he abandoned the desert and moved to Constantinople, settling in the Blachernae district, where, amid the bustle of the city, he was able to pass unnoticed, more secure in his solitude than he had been in the caves of Egypt.</p>\n<p>As he grew in obedience to the commandments of Christ, the grace of working miracles grew in him, and once again he gradually became known. Once a blind man cast himself before Patapius on the street, and the Saint cured him instantly by calling on the name of Christ. Once he healed a man crippled by dropsy, anointing him with the oil from a vigil lamp and signing him with the Cross.</p>\n<p>After blessing the Church for many years with his prayers and miracles, St Patapius fell asleep in peace, and was buried in the church of the Monastery of the Egyptians near Constantinople. In 1904 his precious and incorrupt relics were uncovered in the course of some building at a small monastery near Corinth. From that time the monastery has been dedicated to St Patapius, and many miracles are worked there.</p>"
       },
       {
