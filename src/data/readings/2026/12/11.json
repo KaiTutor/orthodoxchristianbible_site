@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "fetched_at": "2026-07-13T23:48:52.215Z",
+  "fetched_at": "2026-12-11T01:25:43.625Z",
   "data": {
     "pascha_distance": 243,
     "julian_day_number": 2461386,
@@ -12,7 +12,7 @@
     "titles": [
       "Friday of the 28th week after Pentecost"
     ],
-    "summary_title": "Ven. Daniel the Stylite",
+    "summary_title": "Ven. Daniel the Stylite; Saint Nikon the Dry of the Kiev Caves (1101); Our Venerable Father Luke the New Stylite (979)",
     "feast_level": 0,
     "feast_level_description": "Liturgy",
     "feasts": null,
@@ -20,6 +20,14 @@
     "fast_level_desc": "Nativity Fast",
     "fast_exception": 0,
     "fast_exception_desc": "",
+    "fast_abstentions": [
+      "meat",
+      "fish",
+      "dairy",
+      "eggs",
+      "wine",
+      "oil"
+    ],
     "saints": [
       "Ven. Daniel the Stylite",
       "Saint Nikon the Dry of the Kiev Caves (1101)",
@@ -206,7 +214,7 @@
     ],
     "stories": [
       {
-        "title": "Our Venerable Father Daniel the Stylite (490)",
+        "title": "Ven. Daniel the Stylite",
         "story": "<p>He was from Samosata in Mesopotamia, and became a monk at the age of twelve. As a young monk he visited St Symeon the Stylite (September 1) to receive his blessing. Years later he moved to the neighborhood of Constantinople at the request of the holy Patriarch Anatolius (July 3), whom he had healed of a deadly ailment through his prayers. For a time Daniel lived in the church of the Archangel Michael at Anaplus, but nine years later St Symeon the Stylite appeared to him in a vision and told him to imitate Symeon’s ascesis of living on a pillar. For the remaining thirty-three years of his life the Saint did just that. He stood immovably in prayer regardless of the weather: once after a storm his disciples found him standing covered with ice. He was much loved by several Emperors (including Leo the Great), who sought him out for counsel. He reposed at the age of eighty-four, having lived through the reigns of three Emperors.</p>"
       },
       {
