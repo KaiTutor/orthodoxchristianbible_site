@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "fetched_at": "2026-07-13T23:48:53.276Z",
+  "fetched_at": "2026-12-13T23:42:43.444Z",
   "data": {
     "pascha_distance": 246,
     "julian_day_number": 2461389,
@@ -12,7 +12,7 @@
     "titles": [
       "Monday of the 29th week after Pentecost"
     ],
-    "summary_title": "Martyrs Thyrsus, Leucis, Callinicus",
+    "summary_title": "Martyrs Thyrsus, Leucis, Callinicus; Holy Martyrs Philemon, Apollonius, Arian and those with them (3rd c.)",
     "feast_level": 0,
     "feast_level_description": "Liturgy",
     "feasts": null,
@@ -20,6 +20,14 @@
     "fast_level_desc": "Nativity Fast",
     "fast_exception": 0,
     "fast_exception_desc": "",
+    "fast_abstentions": [
+      "meat",
+      "fish",
+      "dairy",
+      "eggs",
+      "wine",
+      "oil"
+    ],
     "saints": [
       "Martyrs Thyrsus, Leucis, Callinicus",
       "Holy Martyrs Philemon, Apollonius, Arian and those with them (3rd c.)"
@@ -198,7 +206,7 @@
     ],
     "stories": [
       {
-        "title": "Holy Martyrs Thyrsus, Leucis and Callinicus (250)",
+        "title": "Martyrs Thyrsus, Leucis, Callinicus",
         "story": "<p>These martyrs contested in Asia Minor during the reign of Decius. Thyrsus and Leucis were executed after horrible torture for confessing themselves as Christians and rebuking the Governor for his slaughter of their brethren. Callinicus was a pagan priest, converted by witnessing the martyrdom and miracles of St Thyrsus; he was beheaded.</p>"
       },
       {
