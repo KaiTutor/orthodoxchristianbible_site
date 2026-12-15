@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "fetched_at": "2026-07-13T23:48:53.620Z",
+  "fetched_at": "2026-12-15T04:56:56.578Z",
   "data": {
     "pascha_distance": 247,
     "julian_day_number": 2461390,
@@ -12,7 +12,7 @@
     "titles": [
       "Tuesday of the 29th week after Pentecost"
     ],
-    "summary_title": "Hieromartyr Eleutherius of Illyria; St Stephen of Surozh",
+    "summary_title": "Hieromartyr Eleutherius of Illyria and his mother, Martyr Evanthia; St Stephen of Surozh; Holy Martyr Eleutherius the Cubicularius (4th c.)",
     "feast_level": 2,
     "feast_level_description": "Black squigg (6-stich typikon symbol)",
     "feasts": null,
@@ -20,8 +20,14 @@
     "fast_level_desc": "Nativity Fast",
     "fast_exception": 1,
     "fast_exception_desc": "Wine and Oil are Allowed",
+    "fast_abstentions": [
+      "meat",
+      "fish",
+      "dairy",
+      "eggs"
+    ],
     "saints": [
-      "Hieromartyr Eleutherius of Illyria",
+      "Hieromartyr Eleutherius of Illyria and his mother, Martyr Evanthia",
       "St Stephen of Surozh",
       "Holy Martyr Eleutherius the Cubicularius (4th c.)",
       "Holy Martyr Bacchus the New (787)",
@@ -180,7 +186,7 @@
     ],
     "stories": [
       {
-        "title": "Holy Hieromartyr Eleutherius, Bishop of Illyria, and those with him (126)",
+        "title": "Hieromartyr Eleutherius of Illyria and his mother, Martyr Evanthia",
         "story": "<p>His name is a form of the Greek word for “freedom.” He was a native of Rome whose father died at a young age, leaving him to be brought up by his mother Anthia, a Christian who reared him in the fear of God and the love of holiness. His virtue and ability were so evident that he was ordained a priest at the age of seventeen and at twenty was made Bishop of Illyria, a large see roughly comprising modern-day Serbia.</p>\n<p>The young bishop’s pastoral and evangelistic work was so successful that many pagans were converted to the Faith through him. His growing reputation drew the attention of the Emperor Hadrian, who sent one of his senior officers named Felix to arrest the holy bishop. But when Felix saw and heard Eleutherius, he was captivated by his teaching, believed in Christ, and was baptized. He and the St Eleutherius returned and presented themselves together before the Emperor, fearlessly confessing their faith.</p>\n<p>Eleutherius was subjected to brutal torture, during which the city prefect Coremonus, who had suggested some of the tortures, was enlightened through the Saint’s prayers for his enemies, and proclaimed Christ. He was baptized by Eleutherius and later beheaded. After a time, when it became clear that fire and torture would not move the holy bishop, he was taken to the amphitheater and beheaded. At the moment of his death, his mother Anthia rushed forward and took his body in her arms. There she also was beheaded by the executioners.</p>\n<p>Pregnant women call on St Eleutherius that they may have a safe delivery.</p>"
       },
       {

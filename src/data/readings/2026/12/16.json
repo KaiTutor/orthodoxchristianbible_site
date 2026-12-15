@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "fetched_at": "2026-07-13T23:48:53.975Z",
+  "fetched_at": "2026-12-15T04:56:56.914Z",
   "data": {
     "pascha_distance": 248,
     "julian_day_number": 2461391,
@@ -12,7 +12,7 @@
     "titles": [
       "Wednesday of the 29th week after Pentecost"
     ],
-    "summary_title": "Prophet Haggai",
+    "summary_title": "Prophet Haggai; Holy Empress and Wonderworker Theophano (893)",
     "feast_level": 0,
     "feast_level_description": "Liturgy",
     "feasts": null,
@@ -20,6 +20,14 @@
     "fast_level_desc": "Nativity Fast",
     "fast_exception": 0,
     "fast_exception_desc": "",
+    "fast_abstentions": [
+      "meat",
+      "fish",
+      "dairy",
+      "eggs",
+      "wine",
+      "oil"
+    ],
     "saints": [
       "Prophet Haggai",
       "Holy Empress and Wonderworker Theophano (893)"
@@ -170,7 +178,7 @@
     ],
     "stories": [
       {
-        "title": "Holy Prophet Haggai (ca. 520 BC)",
+        "title": "Prophet Haggai",
         "story": "<p>He was born in Babylon, of the priestly tribe of Levi, during the captivity of the Jews. After their return to Jerusalem, the Jews began to rebuild the Temple and to worship there according to the Law, but were discouraged by opposition from the local population (many of them Jews who had not gone into captivity). So God raised up the holy Prophets Haggai and Zechariah (February 8) to stir the people to complete their sacred work. Haggai’s prophecies reveal that the drought that the Hebrews were suffering was brought about by their failure to complete the rebuilding of Jerusalem, and would only end when they rededicated themselves to their work. He is ranked tenth among the minor Prophets.</p>"
       },
       {
