@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "fetched_at": "2026-07-13T23:48:54.369Z",
+  "fetched_at": "2026-12-16T03:39:35.626Z",
   "data": {
     "pascha_distance": 249,
     "julian_day_number": 2461392,
@@ -12,7 +12,7 @@
     "titles": [
       "Thursday of the 29th week after Pentecost"
     ],
-    "summary_title": "Holy Prophet Daniel and Three Holy Youths",
+    "summary_title": "Holy Prophet Daniel and Three Holy Youths; Our Holy Father Dionysius the New of Zakinthos (1624)",
     "feast_level": 2,
     "feast_level_description": "Black squigg (6-stich typikon symbol)",
     "feasts": null,
@@ -20,6 +20,12 @@
     "fast_level_desc": "Nativity Fast",
     "fast_exception": 1,
     "fast_exception_desc": "Wine and Oil are Allowed",
+    "fast_abstentions": [
+      "meat",
+      "fish",
+      "dairy",
+      "eggs"
+    ],
     "saints": [
       "Holy Prophet Daniel and Three Holy Youths",
       "Our Holy Father Dionysius the New of Zakinthos (1624)"
@@ -142,7 +148,7 @@
     ],
     "stories": [
       {
-        "title": "Holy Prophet Daniel and the Three Holy Youths Ananias, Azarias and Misael",
+        "title": "Holy Prophet Daniel and Three Holy Youths",
         "story": "<p>Their wonderful story is told in the Book of Daniel, in which the coming of Christ is prophesied and prefigured in several places. Large portions of the book are missing from the protestant Bible: make every effort to obtain and read the full version. The <i>Prayer</i> and <i>Song of the Three Youths in the Furnace</i> have become the Seventh and Eighth of the Old Testament Odes of the Matins Canon; the Odes are sung in full only in monasteries during Lent. The Three Youths’ sojourn in the fiery furnace is prominent in Orthodox hymns and devotions, for their passage through the flames unharmed is a type of the holy Virgin’s incorrupt birth-giving: receiving the divine Fire within her womb, she was not consumed but remained ever-virgin.</p>\n<p>According to the <i>Synaxarion</i>, Daniel reposed in peace at the age of eighty, two years after the return of the Hebrew people from their captivity in Babylon. The Three Youths also reposed in peace. But St Cyril of Alexandria writes that all of them met a martyr’s end, by beheading.</p>\n<p>According to tradition these four were among the righteous dead who rose at Christ’s Crucifixion and were seen by many (Matthew ch. 27).</p>\n<p>The Three Holy Youths were named, in Hebrew, Hananiah, Azariah, and Mishael; the names given above are Greek renderings of the Hebrew names. Their captors also gave them Babylonian names, by which they are also called: Shadrach, Abed-nego, and Meshak, respectively. Daniel was given the Babylonian name Belteshazzar.</p>"
       },
       {
