@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "fetched_at": "2026-07-13T23:48:56.517Z",
+  "fetched_at": "2026-12-22T15:46:55.345Z",
   "data": {
     "pascha_distance": 255,
     "julian_day_number": 2461398,
@@ -12,7 +12,7 @@
     "titles": [
       "Wednesday of the 30th week after Pentecost"
     ],
-    "summary_title": "Holy Ten Martyrs of Crete",
+    "summary_title": "Holy Ten Martyrs of Crete; Our Venerable Father Paul, Archbishop of Neocaesarea (4th c.); Our Holy Father Nahum of Ochrid, Wonderworker and Enlightener of the Slavs (ca. 900)",
     "feast_level": 0,
     "feast_level_description": "Liturgy",
     "feasts": null,
@@ -20,6 +20,14 @@
     "fast_level_desc": "Nativity Fast",
     "fast_exception": 0,
     "fast_exception_desc": "",
+    "fast_abstentions": [
+      "meat",
+      "fish",
+      "dairy",
+      "eggs",
+      "wine",
+      "oil"
+    ],
     "saints": [
       "Holy Ten Martyrs of Crete",
       "Our Venerable Father Paul, Archbishop of Neocaesarea (4th c.)",
@@ -220,7 +228,7 @@
     ],
     "stories": [
       {
-        "title": "The Ten Holy Martyrs of Crete (250)",
+        "title": "Holy Ten Martyrs of Crete",
         "story": "<p>All ten suffered for Christ together on Crete during the reign of the Emperor Decius. They were tormented and humiliated for thirty days, but bore their trials with such serenity that the Governor feared that others would be converted to the Faith, so had all of them beheaded.</p>"
       },
       {
