@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "fetched_at": "2026-07-13T23:48:56.910Z",
+  "fetched_at": "2026-12-23T15:42:21.802Z",
   "data": {
     "pascha_distance": 256,
     "julian_day_number": 2461399,
@@ -22,7 +22,16 @@
     "fast_level_desc": "Nativity Fast",
     "fast_exception": 9,
     "fast_exception_desc": "Strict Fast",
+    "fast_abstentions": [
+      "meat",
+      "fish",
+      "dairy",
+      "eggs",
+      "wine",
+      "oil"
+    ],
     "saints": [
+      "Eve of the Nativity of Christ",
       "Holy Virgin and Martyr Eugenia and her companions (ca. 190)"
     ],
     "service_notes": null,
