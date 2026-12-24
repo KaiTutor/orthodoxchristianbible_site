@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "fetched_at": "2026-07-13T23:48:57.276Z",
+  "fetched_at": "2026-12-24T15:38:10.426Z",
   "data": {
     "pascha_distance": 257,
     "julian_day_number": 2461400,
@@ -22,6 +22,7 @@
     "fast_level_desc": "No Fast",
     "fast_exception": 11,
     "fast_exception_desc": "Fast Free",
+    "fast_abstentions": [],
     "saints": [
       "The Shepherds who saw the Lord",
       "The Veneration of the Magi"
