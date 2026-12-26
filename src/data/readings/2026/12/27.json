@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "fetched_at": "2026-07-13T23:48:57.984Z",
+  "fetched_at": "2026-12-26T14:50:57.640Z",
   "data": {
     "pascha_distance": 259,
     "julian_day_number": 2461402,
@@ -23,13 +23,15 @@
     "fast_level_desc": "No Fast",
     "fast_exception": 11,
     "fast_exception_desc": "Fast Free",
+    "fast_abstentions": [],
     "saints": [
+      "Theodore, Patriarch of Constantinople",
       "Our Righteous Father Theodore the Branded, brother of St Theophanes the Hymnographer"
     ],
     "service_notes": null,
     "abbreviated_reading_indices": [
-      2,
-      4
+      1,
+      3
     ],
     "readings": [
       {
