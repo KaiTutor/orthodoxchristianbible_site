@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "fetched_at": "2026-07-13T23:48:58.694Z",
+  "fetched_at": "2026-12-28T18:54:12.360Z",
   "data": {
     "pascha_distance": 261,
     "julian_day_number": 2461404,
@@ -12,7 +12,7 @@
     "titles": [
       "Tuesday of the 31st week after Pentecost"
     ],
-    "summary_title": "Holy Innocents Slain by Herod",
+    "summary_title": "Holy Innocents Slain by Herod; Our Venerable Father Marcellus, Abbot of the Monastery of the Unsleeping Ones (485); Our Righteous Father Thaddeus the Confessor",
     "feast_level": 0,
     "feast_level_description": "Liturgy",
     "feasts": null,
@@ -20,8 +20,10 @@
     "fast_level_desc": "No Fast",
     "fast_exception": 11,
     "fast_exception_desc": "Fast Free",
+    "fast_abstentions": [],
     "saints": [
       "Holy Innocents Slain by Herod",
+      "Our Righteous Father Thaddeus the Confessor",
       "Our Venerable Father Marcellus, Abbot of the Monastery of the Unsleeping Ones (485)"
     ],
     "service_notes": null,
@@ -184,7 +186,7 @@
     ],
     "stories": [
       {
-        "title": "The Holy Infants Killed for Christ's Sake in Bethlehem",
+        "title": "Holy Innocents Slain by Herod",
         "story": "<p>See Matthew ch. 2. Their number is sometimes put at fourteen thousand.</p>\n<p>In our own day, the icon of “Rachel weeping for her children” (Matthew 2:18) has come to commemorate also the tens of millions of children who have died through abortion.</p>"
       },
       {
