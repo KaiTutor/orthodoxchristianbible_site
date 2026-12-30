@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "fetched_at": "2026-07-13T23:48:59.402Z",
+  "fetched_at": "2026-12-30T16:22:18.301Z",
   "data": {
     "pascha_distance": 263,
     "julian_day_number": 2461406,
@@ -12,17 +12,19 @@
     "titles": [
       "Thursday of the 31st week after Pentecost"
     ],
-    "summary_title": "Ven. Melania the Younger of Rome",
+    "summary_title": "Leavetaking of the Nativity",
     "feast_level": 0,
     "feast_level_description": "Liturgy",
-    "feasts": null,
+    "feasts": [
+      "Leavetaking of the Nativity"
+    ],
     "fast_level": 0,
     "fast_level_desc": "No Fast",
     "fast_exception": 11,
     "fast_exception_desc": "Fast Free",
+    "fast_abstentions": [],
     "saints": [
       "Ven. Melania the Younger of Rome",
-      "Our Holy Mother Melania the Younger of Rome (439)",
       "Saint Zoticus, Cherisher of the Poor and Servant of Lepers (4th c)",
       "St Theophylact, Archbishop of Ochrid (ca. 1126)"
     ],
@@ -165,7 +167,7 @@
     ],
     "stories": [
       {
-        "title": "Our Holy Mother Melania the Younger of Rome (439)",
+        "title": "Ven. Melania the Younger of Rome",
         "story": "<p>She was born in 383 in Rome, to a very wealthy family with large estates in Italy, Africa, Spain and even Britain. She was the grand- daughter of St Melania the Elder (June 8) and a pious disciple of Christ from a young age. She was married against her will at the age of fourteen, to a relative named Apinianus. They had two children, both of whom died in early childhood. Henceforth Melania and her husband dedicated themselves entirely to God. They had both dreamed of a high wall that they would have to climb before they could pass through the narrow gate that leads to life, and soon began to take measures to dispose of their wealth. This aroused opposition from some of the Senate, who were concerned that the selling off of such huge holdings would disrupt the economy of the State itself.</p>\n<p>With the support of the Empress, though, Melania was able to free 8000 of her slaves and give each a gift of three gold pieces to begin life as freedmen. She employed agents to help fund the establishment of churches and monasteries throughout the Empire, donated many estates to the Church, and sold many more, giving the proceeds as alms. When Rome fell to the Goths under Alaric in 410, Melania and Apinianus moved to Sicily, then to Africa, where they completed the sale of their propery, donating the proceeds to monasteries and to aiding victims of the barbarians.</p>\n<p>In Africa Melania, now aged about thirty, took up a life of the strictest asceticism: she kept a total fast on weekdays, only eating on Saturday and Sunday; she slept two hours a night, giving the rest of the night to vigil and prayer. Her days were spent in charitable works, using the remainder of her wealth to relieve the poor and benefit the Church. After seven years in Africa, Melania, her mother and her husband left on pilgrimage to the Holy Land. There they founded a monastery on the Mount of Olives, which grew to a community of ninety nuns. Melania’s mother died in 431, then her husband and spiritual brother Apinianus ; she buried them side by side.</p>\n<p>Save for one visit to Constantinople, Melania continued to live in reclusion in a small cave on the Mount of Olives; she became an advisor to the Empress Eudocia, who sought her expert counsel on her gifts to churches and monasteries.</p>\n<p>Melania fell ill keeping the Vigil of Nativity in 439, and fell asleep in the Lord six days later; her last words were ‘As it has pleased the Lord, so it has come to pass.’ Her monastery was destroyed in 614 by the Persians, but her cave hermitage on the Mount of Olives is still a place of pilgrimage and veneration.</p>"
       },
       {
