@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "fetched_at": "2026-07-13T23:48:59.776Z",
+  "fetched_at": "2026-12-31T16:17:52.275Z",
   "data": {
     "pascha_distance": 264,
     "julian_day_number": 2461407,
@@ -12,19 +12,21 @@
     "titles": [
       "Friday of the 31st week after Pentecost"
     ],
-    "summary_title": "Circumcision of Our Lord; St Basil the Great",
+    "summary_title": "Circumcision of Our Lord",
     "feast_level": 6,
     "feast_level_description": "Red cross circle (great feast typikon symbol)",
     "feasts": [
-      "Circumcision of Our Lord; St Basil the Great"
+      "Circumcision of Our Lord"
     ],
     "fast_level": 0,
     "fast_level_desc": "No Fast",
     "fast_exception": 11,
     "fast_exception_desc": "Fast Free",
+    "fast_abstentions": [],
     "saints": [
-      "St Gregory, Bishop of Nazianzus (374), father of St Gregory the Theologian",
-      "St Emilia (375), mother of Sts Macrina, Basil the Great and Gregory of Nyssa, Peter of Sebaste, and Theosevia"
+      "Our Father among the Saints Basil the Great (379).",
+      "Telemachos the Martyr",
+      "St Gregory, Bishop of Nazianzus (374), father of St Gregory the Theologian"
     ],
     "service_notes": null,
     "abbreviated_reading_indices": [
@@ -565,10 +567,6 @@
       {
         "title": "St Gregory, Bishop of Nazianzus (374), father of St Gregory the Theologian",
         "story": "<p>He converted to Christianity from paganism as an adult through the influence of his pious wife St Nonna (Aug. 5). He was made Bishop of Nazianzus in Cappadocia in 329, and served faithfully for forty-five years, defending his flock against the inroads of Arianism and the persecutions of Julian the Apostate. Late in life, he ordained his son Gregory, later known as St Gregory the Theologian (Jan. 25) to assist him. He reposed in peace, aged almost 100.</p>"
-      },
-      {
-        "title": "St Emilia (375), mother of Sts Macrina, Basil the Great and Gregory of Nyssa, Peter of Sebaste, and Theosevia",
-        "story": "<p>Her main commemoration is on May 8.</p>"
       }
     ]
   }
