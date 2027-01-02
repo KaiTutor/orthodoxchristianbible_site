@@ -1,6 +1,6 @@
 {
   "date": "2027-01-03",
-  "fetched_at": "2026-07-13T23:49:00.739Z",
+  "fetched_at": "2027-01-02T15:15:32.888Z",
   "data": {
     "pascha_distance": 266,
     "julian_day_number": 2461409,
@@ -23,6 +23,7 @@
     "fast_level_desc": "No Fast",
     "fast_exception": 11,
     "fast_exception_desc": "Fast Free",
+    "fast_abstentions": [],
     "saints": [
       "Prophet Malachi",
       "Holy Martyr Gordius of Caesarea (4th c.)",
@@ -239,7 +240,7 @@
     ],
     "stories": [
       {
-        "title": "Prophet Malachi (ca. 400 BC)",
+        "title": "Prophet Malachi",
         "story": "<p>He is the last of the twelve Minor Prophets and the last of all the Prophets of the Old Testament. His name means ‘My Angel’ or ‘My Messenger.’ He returned with the exiled Jews from Babylon and took part in the rebuilding of the Temple in Jerusalem. His prophecy announces to the ear of faith that the Lord will soon bring the Hebrew priesthood to an end in the coming of Christ, the Sun of Righteousness (Malachi 4:2), the eternal Priest.</p>"
       },
       {
